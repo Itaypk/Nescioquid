@@ -23,8 +23,8 @@ updates:
         patterns:
           - "*"
 
-  # The workflows pin actions by major tag (actions/checkout@v4), which already picks up minor and
-  # patch releases on its own — so in practice this only proposes major bumps. Monthly is plenty.
+  # The workflows pin actions by commit SHA, which never updates on its own. Dependabot rewrites both
+  # the SHA and the trailing `# vX.Y.Z` comment.
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
